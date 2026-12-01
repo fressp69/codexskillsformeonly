@@ -1,0 +1,7 @@
+# Reading JEM and GEO geometry
+
+JEM (OptiFine-style custom entity model): textureSize defines logical UV dimensions; models and nested submodels may contain part, id, translate, rotate, invertAxis, mirrorTexture, boxes, sizeAdd, textureOffset or explicit uvNorth/uvSouth/uvEast/uvWest/uvUp/uvDown. coordinates stores x,y,z,width,height,depth, not min/max corners. Nested transforms, axis inversion, attachment versus replacement and animation expressions are format-specific. A static cuboid preview is not a CEM interpreter. Never execute bundled animation expressions or Lua.
+
+Bedrock-style GEO: minecraft:geometry entries have description (including texture_width/height), bones with name/parent/pivot/rotation, cubes with origin/size/inflate/rotation/pivot and box or per-face uv. Read actual bone hierarchy and UV semantics. A head-mounted model may have only one head bone; a file named armor does not imply a full-body rig. The FurfSky reference contains 78 GEO files, all head-bound, and 218 cuboids. Worn body texture definitions are separate. Convert only when the target exporter and coordinate conventions are known. Preserve original source and note unsupported transforms rather than silently flattening them.
+
+Use the read-only inventory approach in [Resource Pack Study](../../minecraft-resource-pack-study/SKILL.md). For exact preview of unsupported geometry use the appropriate editor/client with user permission and available tools; do not claim the ordinary Java cuboid renderer handles all formats.

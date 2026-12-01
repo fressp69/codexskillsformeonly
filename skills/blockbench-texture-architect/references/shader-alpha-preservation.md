@@ -1,0 +1,5 @@
+# Shader-sensitive alpha and emission
+
+Some resource packs use near-opaque alpha values as encoded rendering flags rather than ordinary translucency. The source armor study observed 252 and 253. Inspect actual GLSL and target overlay before assigning meaning; do not generalize those values to all packs. Never threshold, premultiply, quantize or normalize alpha during an edit unless explicitly needed and understood. Keep exact RGBA in untouched regions; nearest-neighbor integer enlargement preserves the samples. If changing encoded textures, retain original reserved values and document intentional changes.
+
+Prefer normal vanilla art or supported native model light emission when suitable. Native model emission and disabled shade are separate from casting light into the world. Layer base, low-intensity glow and localized bright accents when supported, keeping original textures and model references distinct. Shader effects, glint and fractional-alpha compositing may not appear in offline preview. No client acceptance validation.

@@ -9,6 +9,8 @@ Use for Minecraft 3D items, tools, mechanical props, decoration, and Blockbench 
 
 ## Workflow
 
+Read [practical asset design lessons](references/asset-design-lessons.md) for user feedback and geometry reduction. For armor use [Armor Architect](../minecraft-armor-architect/SKILL.md).
+
 Read [hybrid geometry and source-model interpretation](references/hybrid-geometry.md) for angular/planar models and modular assets. For exported pack JSON use [resource-pack study](../minecraft-resource-pack-study/SKILL.md) and its offline adapter.
 
 1. Read [geometry and format decisions](references/geometry-and-formats.md). Establish silhouette, axes, proportions, intended orientation, real runtime target, joint/pivot positions and a practical element budget. Prefer texture detail for features that do not change silhouette or motion.

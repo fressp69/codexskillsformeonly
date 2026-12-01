@@ -1,0 +1,7 @@
+# Layered armor geometry
+
+Use the player mannequin only as a guide, not a solid block that is claimed to be wearable. Decide whether a shell needs hollow/open areas in editor geometry or merely represents a textured built-in armor surface. Establish silhouettes with head, torso and limb-relative shells first. Use original art to convey panel divisions, metallic bevels, vents, and bolts before adding geometry. Add thin secondary plates only where depth changes silhouette or reads from several views; avoid disconnected rectangular attachments and bulky arms. Leave joint motion space and keep plate ownership with the relevant limb. Name subassemblies semantically and preserve their pivots.
+
+For client-specific armor definitions, inflation is useful for keeping base UV islands while adding clearance. Reference study observed sizeAdd values .5/.75/1 in JEM, and GEO inflate .75/1.04688 in a layered helmet. These are measurements, not universal fit defaults. Distinguish intended inflation-driven texture scaling from accidental UV distortion. Thin edge faces should have proportional UV spans, or a deliberately uniform material swatch, not a detailed square patch stretched into a strip. Avoid coplanar overlapping faces and duplicated surfaces.
+
+Compare silhouette before and after a plate is added; remove plates that contribute nothing. User handles animation and in-game clipping checks.

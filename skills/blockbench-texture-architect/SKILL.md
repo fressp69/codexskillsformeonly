@@ -5,6 +5,8 @@ description: "Design UV-aware Blockbench textures and atlases, preserve texel de
 
 # Blockbench Texture Architect
 
+Read [pixel-art discipline](references/pixel-art-discipline.md), [shader-sensitive alpha](references/shader-alpha-preservation.md) and [cross-face continuity](../minecraft-armor-architect/references/cross-face-continuity.md) for native art production.
+
 For palette, selective highlights, emissive-mask art and sizing shared/multiple atlases, read [material art and atlas budget](references/material-art-and-atlas-budget.md).
 
 Use with [model architect](../blockbench-model-architect/SKILL.md) for geometry and [imagegen](../../minecraft-agent-skills/minecraft-imagegen/SKILL.md) for generation. Inspect actual .bbmodel, texture frames, logical UV sizes and face assignments before changing art. Preserve approved art, alpha, geometry and UVs unless requested.

@@ -21,6 +21,8 @@ server brand asset.
 
 ### References
 
+- Read [native pixel-art direction](references/native-pixel-art-direction.md) for focused material palettes and actual UV-aware art.
+
 - For material palettes, low-resolution highlights and atlas budget use [Texture Architect material art](../../skills/blockbench-texture-architect/references/material-art-and-atlas-budget.md).
 
 - Read [prompt patterns](references/prompt-patterns.md) for an underspecified request or a generation/edit prompt template.

@@ -12,6 +12,7 @@ audio assets: textures, models, sounds, language files, and fonts. No Java or mo
 loader is required for those vanilla assets.
 
 ### Routing Boundaries
+- For armor distinguish inventory, held and worn contexts with [Armor Architect](../../skills/minecraft-armor-architect/SKILL.md); never assume a generic model equips itself.
 - For uploaded reference pack analysis use [minecraft-resource-pack-study](../../skills/minecraft-resource-pack-study/SKILL.md). For visual selectors, display-context states and wearable layers read [dispatch and equipment](references/dispatch-and-equipment.md).
 - `Use together with`: [blockbench-model-architect](../../skills/blockbench-model-architect/SKILL.md) for editable 3D cuboids and offline model previews; [blockbench-texture-architect](../../skills/blockbench-texture-architect/SKILL.md) for actual UV/atlas workflows; [blockbench-animation-studio](../../skills/blockbench-animation-studio/SKILL.md) for flipbook conversion and APNG previews.
 - `Use together with`: [minecraft-custom-gui](../../skills/minecraft-custom-gui/SKILL.md) for custom inventory GUIs, menu font overlays, spacing glyphs, HUDs and offline layout previews. GUI validation is performed by the user.

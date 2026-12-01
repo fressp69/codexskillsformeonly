@@ -15,3 +15,7 @@ Use when the user supplies a pack or asks what an actual asset looks like. Read 
 6. If authorized to update the skill repo, retain only original written methodology, measurements and original helper scripts. Do not commit supplied models, textures, sounds, pack archives or generated source-derived previews without redistribution permission. Study assets remain local.
 
 For modelling see [Model Architect](../blockbench-model-architect/SKILL.md); texturing [Texture Architect](../blockbench-texture-architect/SKILL.md); GUI [Custom GUI](../minecraft-custom-gui/SKILL.md); animation [Animation Studio](../blockbench-animation-studio/SKILL.md); runtime VFX [Paper Display FX](../../paper-display-fx/SKILL.md). Use only the relevant references.
+
+## Additional source formats and armor study
+
+For user-supplied CATS v1 or .cats.zip, use scripts/cats-to-study-zip.py SOURCE --out LOCAL-STUDY.zip before running the catalogue tool. This is a local inspection copy only; do not redistribute it. The reader follows the public CATS specification and does not execute mods. Inspect [armor and FurfSky findings](references/armor-and-furfsky-findings.md), then [Armor Architect](../minecraft-armor-architect/SKILL.md) for JEM/GEO interpretation, vanilla equipment boundaries and static previews. Do not imply that reading a CATS file enables Catharsis rendering.

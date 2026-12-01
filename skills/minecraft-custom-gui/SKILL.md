@@ -13,6 +13,8 @@ Default for SkillsSMP: Paper 1.21.11, Java 21, unmodified Java Edition clients w
 
 ## Route by need
 
+- Reusable themes and progression graphics: [modular progression and themes](references/modular-progression-and-themes.md).
+
 - Advanced bars, offset fonts, nine-slice tooltips: [advanced bars and tooltips](references/advanced-bars-and-tooltips.md).
 
 - Visual design, slot mapping and preview: this skill, [methodology](methodology.md), [layout and art](references/layout-and-art.md).
