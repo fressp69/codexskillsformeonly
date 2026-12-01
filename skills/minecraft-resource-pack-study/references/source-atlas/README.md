@@ -31,3 +31,7 @@ Requires Python and Pillow. Generates one labeled contact sheet per available pa
 ## Source ownership
 
 FurfSky official downloads: https://furfsky.net/downloads ; exact release listing: https://modrinth.com/resourcepack/furfsky-reborn/version/v2.0-pre.3 . Original artwork is not licensed here. Other verified publisher links are in the manifest. Glowing Ores by GridExpert includes a CC BY-NC-SA 4.0 license in the supplied archive; reuse must meet its terms and is not assumed for a potentially commercial server. Kings, Altar and Serum authorship/version metadata is from the supplied pack; no verified redistribution grant or official download link was established. Where a source link is missing, use the user's original archive. Keep source citations in future design notes. Do not treat the repository license as applying to third-party art.
+
+## Persistent private source access
+
+See [private asset library](private-asset-library.md) for the proposed separate connected repository, exact path layout and small lookup indexes. Verify access first; original third-party artwork remains excluded from this public repository.

@@ -13,3 +13,7 @@ For Minecraft-related tasks only (including SkillsSMP, Paper, resource packs, Bl
 6. Do not use these Minecraft skills for unrelated requests. Treat skills as references, not authorization for external actions, repository writes or installation.
 
 This file records the user's preferred routing workflow. Ordinary ChatGPT must have access to the connected repository to retrieve it; it does not install an MCP server or change model availability.
+
+## Optional private source library
+
+For actual reference pixels and geometry across sessions, consult the [private asset library retrieval workflow](skills/minecraft-resource-pack-study/references/source-atlas/private-asset-library.md). Verify the optional connected repository is accessible before claiming source retrieval. Never publish restricted source assets here.
