@@ -1,0 +1,14 @@
+interface:
+  display_name: Minecraft JAR Decompiler
+  short_description: Inspect Minecraft JARs and trace verified implementations
+  default_prompt: Use $minecraft-jar-decompiler to analyse this authorised Minecraft
+    plugin JAR.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

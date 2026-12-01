@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+import argparse,datetime,json,platform,zipfile
+from pathlib import Path
+from common import manifest_info,write_json
+p=argparse.ArgumentParser(description='Generate factual metadata for an inspected JAR.'); p.add_argument('jar',type=Path); p.add_argument('--output',type=Path,required=True); p.add_argument('--decompiler'); p.add_argument('--decompiled',type=Path); p.add_argument('--resources',type=Path); p.add_argument('--origin'); p.add_argument('--authorization-known',action='store_true'); a=p.parse_args()
+m=manifest_info(a.jar)
+with zipfile.ZipFile(a.jar) as z:
+    cls=[n for n in z.namelist() if n.endswith('.class')]
+info={'original_filename':m['filename'],'plugin_or_mod_name':m['name'],'plugin_version':m['version'],'sha256':m['sha256'],'original_file_size_bytes':m['size_bytes'],'source_or_origin':a.origin,'licence_and_authorization':('User stated authorization; license not independently verified' if a.authorization_known else 'Unknown; confirm authorization and license'),'target_minecraft_version':m['target_minecraft'],'java_class_versions':sorted({int.from_bytes(z.read(n)[6:8],'big') for n in cls if len(z.read(n))>=8}) if cls else [],'decompiler_name_and_version':a.decompiler or 'Not run/unknown','decompilation_date_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'total_class_count':len(cls),'successfully_decompiled_class_count':len(list(a.decompiled.rglob('*.java'))) if a.decompiled and a.decompiled.exists() else 0,'failed_class_count':'Unknown unless logged by engine','detected_dependencies':m['dependencies'],'obfuscation_indicators':'Not assessed','extracted_resource_count':sum(1 for x in a.resources.rglob('*') if x.is_file()) if a.resources and a.resources.exists() else 0,'known_decompilation_limitations':'Record engine errors and unresolved classes in analysis notes.','relative_output_paths':{'decompiled_source':str(a.decompiled) if a.decompiled else None,'extracted_resources':str(a.resources) if a.resources else None},'runtime_environment':platform.python_version()}
+write_json(a.output,info); print(f'Wrote {a.output}')
