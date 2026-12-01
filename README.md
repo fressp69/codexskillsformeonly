@@ -23,3 +23,7 @@ For **every Minecraft-related request only**, follow [AGENTS.md](AGENTS.md): con
 See [general usage boundaries](minecraft-agent-skills/README.md). For GUI work, generate offline previews automatically if possible; the user performs validation and in-game checks.
 
 Blockbench source provenance and license: [attribution](skills/blockbench-source/ATTRIBUTION.md). For supported models generate offline previews from actual .bbmodel geometry; the user handles final validation.
+
+## Original resource-pack references
+
+[Direct source reference atlas](skills/minecraft-resource-pack-study/references/source-atlas/README.md) — exact asset paths, eight archive hashes, official links where known, and local source-art contact sheet generation. Consult relevant examples before creating complex Minecraft assets.

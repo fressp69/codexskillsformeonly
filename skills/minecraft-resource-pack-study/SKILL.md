@@ -19,3 +19,7 @@ For modelling see [Model Architect](../blockbench-model-architect/SKILL.md); tex
 ## Additional source formats and armor study
 
 For user-supplied CATS v1 or .cats.zip, use scripts/cats-to-study-zip.py SOURCE --out LOCAL-STUDY.zip before running the catalogue tool. This is a local inspection copy only; do not redistribute it. The reader follows the public CATS specification and does not execute mods. Inspect [armor and FurfSky findings](references/armor-and-furfsky-findings.md), then [Armor Architect](../minecraft-armor-architect/SKILL.md) for JEM/GEO interpretation, vanilla equipment boundaries and static previews. Do not imply that reading a CATS file enables Catharsis rendering.
+
+## Direct source reference atlas
+
+Before complex original visual asset work, consult [source atlas](references/source-atlas/README.md) and the exact example paths. Reopen the user's original archives or obtain an authorized publisher copy when needed. Use scripts/reference-sheets.py to reproduce local source PNG references, not unrelated web images. No original artwork is stored in the repository.

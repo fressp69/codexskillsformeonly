@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "notes": "Exact user-uploaded archive names and SHA-256 hashes. CATS paths refer to inner members. All artwork remains in local source packs; no image bytes in this manifest.",
+  "packs": [
+    {
+      "id": "furfsky",
+      "archive": "FurfSky Reborn.cats.zip",
+      "sha256": "e2620f2e46892f8f80ad9fae4d384c608f8536198c9f0d5fc401132cfe2e2c7e",
+      "source": "https://modrinth.com/resourcepack/furfsky-reborn/version/v2.0-pre.3",
+      "cats": true,
+      "examples": [
+        {
+          "title": "Shadow Fury",
+          "path": "item_melee/assets/item_melee/textures/item/shadow_fury.png",
+          "lesson": "compact native pixel art"
+        },
+        {
+          "title": "Terminator",
+          "path": "item_ranged/assets/item_ranged/textures/item/terminator.png",
+          "lesson": "silhouette and negative space"
+        },
+        {
+          "title": "Hyperion",
+          "path": "item_melee/assets/item_melee/textures/item/hyperion.png",
+          "lesson": "16x448, 28 square frames; sample frame 0",
+          "frame_height": 16
+        },
+        {
+          "title": "Aspect of the Void",
+          "path": "item_melee/assets/item_melee/textures/item/aspect_of_the_void.png",
+          "lesson": "16x624, 39 square frames; sample frame 0",
+          "frame_height": 16
+        },
+        {
+          "title": "Legacy Divan helmet",
+          "path": "legacy_divan/assets/legacy_divan/textures/entity/equipment/humanoid/divan_helmet.png",
+          "lesson": "layered helmet artwork"
+        },
+        {
+          "title": "Mining light",
+          "path": "theme_light/assets/fsr/textures/gui/sprites/gui_modifiers/skills/mining/1.png",
+          "lesson": "same GUI layout; different theme"
+        },
+        {
+          "title": "Mining dark",
+          "path": "theme_dark/assets/fsr/textures/gui/sprites/gui_modifiers/skills/mining/1.png",
+          "lesson": "same GUI layout; different theme"
+        },
+        {
+          "title": "Mining darker",
+          "path": "theme_darker/assets/fsr/textures/gui/sprites/gui_modifiers/skills/mining/1.png",
+          "lesson": "same GUI layout; different theme"
+        },
+        {
+          "title": "Mining legacy",
+          "path": "theme_legacy/assets/fsr/textures/gui/sprites/gui_modifiers/skills/mining/1.png",
+          "lesson": "same GUI layout; different theme"
+        },
+        {
+          "title": "unlocked start_right",
+          "path": "gui_skyblock_gui/assets/fsr_generated/textures/item/collections/foraging/unlocked/start_right.png",
+          "lesson": "modular progression tile"
+        },
+        {
+          "title": "unlocked left_right",
+          "path": "gui_skyblock_gui/assets/fsr_generated/textures/item/collections/foraging/unlocked/left_right.png",
+          "lesson": "modular progression tile"
+        },
+        {
+          "title": "unlocked left_down",
+          "path": "gui_skyblock_gui/assets/fsr_generated/textures/item/collections/foraging/unlocked/left_down.png",
+          "lesson": "modular progression tile"
+        },
+        {
+          "title": "unlocked up_left",
+          "path": "gui_skyblock_gui/assets/fsr_generated/textures/item/collections/foraging/unlocked/up_left.png",
+          "lesson": "modular progression tile"
+        },
+        {
+          "title": "unlocked right_end",
+          "path": "gui_skyblock_gui/assets/fsr_generated/textures/item/collections/foraging/unlocked/right_end.png",
+          "lesson": "modular progression tile"
+        },
+        {
+          "title": "unlocking start_right",
+          "path": "gui_skyblock_gui/assets/fsr_generated/textures/item/collections/foraging/unlocking/start_right.png",
+          "lesson": "modular progression tile"
+        },
+        {
+          "title": "unlocking left_right",
+          "path": "gui_skyblock_gui/assets/fsr_generated/textures/item/collections/foraging/unlocking/left_right.png",
+          "lesson": "modular progression tile"
+        },
+        {
+          "title": "unlocking left_down",
+          "path": "gui_skyblock_gui/assets/fsr_generated/textures/item/collections/foraging/unlocking/left_down.png",
+          "lesson": "modular progression tile"
+        },
+        {
+          "title": "unlocking up_left",
+          "path": "gui_skyblock_gui/assets/fsr_generated/textures/item/collections/foraging/unlocking/up_left.png",
+          "lesson": "modular progression tile"
+        },
+        {
+          "title": "unlocking right_end",
+          "path": "gui_skyblock_gui/assets/fsr_generated/textures/item/collections/foraging/unlocking/right_end.png",
+          "lesson": "modular progression tile"
+        }
+      ]
+    },
+    {
+      "id": "kings",
+      "archive": "Kings-Weapons-Pack.zip",
+      "sha256": "f05f6eda5ce5f62736dc31fae886bd916510b7abc522660be788679bb5b612dd",
+      "examples": [
+        {
+          "title": "Lifestealer atlas 0",
+          "path": "assets/kings/textures/item/lifestealer_0.png",
+          "lesson": "64x64 atlas"
+        },
+        {
+          "title": "Lifestealer atlas 1",
+          "path": "assets/kings/textures/item/lifestealer_1.png",
+          "lesson": "64x64 atlas"
+        },
+        {
+          "title": "Lifestealer tooltip",
+          "path": "assets/kings/textures/gui/sprites/tooltip/lifestealer_background.png",
+          "lesson": "themed tooltip"
+        },
+        {
+          "title": "HUD strip 1",
+          "path": "assets/kings/textures/font/power_bar_1.png",
+          "lesson": "binary width bar"
+        },
+        {
+          "title": "HUD strip 2",
+          "path": "assets/kings/textures/font/power_bar_2.png",
+          "lesson": "binary width bar"
+        },
+        {
+          "title": "HUD strip 4",
+          "path": "assets/kings/textures/font/power_bar_4.png",
+          "lesson": "binary width bar"
+        },
+        {
+          "title": "HUD strip 8",
+          "path": "assets/kings/textures/font/power_bar_8.png",
+          "lesson": "binary width bar"
+        },
+        {
+          "title": "HUD strip 16",
+          "path": "assets/kings/textures/font/power_bar_16.png",
+          "lesson": "binary width bar"
+        },
+        {
+          "title": "HUD strip 32",
+          "path": "assets/kings/textures/font/power_bar_32.png",
+          "lesson": "binary width bar"
+        },
+        {
+          "title": "HUD strip 64",
+          "path": "assets/kings/textures/font/power_bar_64.png",
+          "lesson": "binary width bar"
+        },
+        {
+          "title": "HUD strip 128",
+          "path": "assets/kings/textures/font/power_bar_128.png",
+          "lesson": "binary width bar"
+        }
+      ]
+    },
+    {
+      "id": "altar",
+      "archive": "AltarSMP-ResourcePack.zip",
+      "sha256": "1d95f4e5fef7cf58ab8da26bec289c25977f3b5f5aebe582e55167ba222a4575",
+      "examples": [
+        {
+          "title": "Shadow Blade tooltip",
+          "path": "assets/altarsmp/textures/gui/sprites/tooltip/shadow_blade/shadow_blade_background.png",
+          "lesson": "nine-slice"
+        },
+        {
+          "title": "Frost Scythe frame",
+          "path": "assets/altarsmp/textures/gui/sprites/tooltip/frost_scythe/frost_scythe_frame.png",
+          "lesson": "themed frame"
+        },
+        {
+          "title": "Gold whirlwind",
+          "path": "assets/mythicweapons/textures/vfx/vfx_gold_whirlwind_texture.png",
+          "lesson": "animated VFX frame 0",
+          "frame_height": 128
+        },
+        {
+          "title": "Blight ring",
+          "path": "assets/mythicweapons/textures/item/vfx/blight_ring.png",
+          "lesson": "transparent effect texture"
+        }
+      ]
+    },
+    {
+      "id": "serum",
+      "archive": "serum SMP.zip",
+      "sha256": "72c5c84dfa9efdced52c6435861fec9c1adad7b11cb03d879ff3f01c5f7defed",
+      "examples": [
+        {
+          "title": "Sovereign atlas",
+          "path": "assets/serumsmp/textures/item/sovereign_atlas.png",
+          "lesson": "shared model atlas"
+        },
+        {
+          "title": "Sovereign triangle",
+          "path": "assets/serumsmp/textures/item/sovereign_tri_1.png",
+          "lesson": "transparent polygon approximation"
+        },
+        {
+          "title": "Hardlight wings",
+          "path": "assets/serumsmp/textures/entity/equipment/wings/hardlight_wings.png",
+          "lesson": "equipment wings texture"
+        }
+      ]
+    },
+    {
+      "id": "ores",
+      "archive": "NewGlowingOres-§6[Border]§r.zip",
+      "sha256": "623ef37ea6821f3d02e68631fcca20ac18fe95647af580a279604a9314203f0b",
+      "source": "https://www.curseforge.com/minecraft/texture-packs/new-glowing-ores",
+      "examples": [
+        {
+          "title": "Diamond ore base",
+          "path": "assets/minecraft/optifine/ctm/ores/diamond_ore/0.png",
+          "lesson": "material pixel clusters"
+        },
+        {
+          "title": "Diamond ore emissive",
+          "path": "assets/minecraft/optifine/ctm/ores/diamond_ore/0_e.png",
+          "lesson": "separate emissive mask; client dependent"
+        }
+      ]
+    },
+    {
+      "id": "minimal",
+      "archive": "my-minimal-armor-1.21.11-v1.4.zip",
+      "sha256": "1cc3d7f4b70b25610bde3f72c0ff1bcdebd383bbdb91bef4446812951cd89f3e",
+      "source": "https://www.curseforge.com/minecraft/texture-packs/minimal-armor-countxd/files/7573002",
+      "examples": [
+        {
+          "title": "Diamond humanoid",
+          "path": "assets/minecraft/textures/entity/equipment/humanoid/diamond.png",
+          "lesson": "selective transparent armor"
+        },
+        {
+          "title": "Diamond leggings",
+          "path": "assets/minecraft/textures/entity/equipment/humanoid_leggings/diamond.png",
+          "lesson": "minimal leg coverage"
+        }
+      ]
+    },
+    {
+      "id": "glowing",
+      "archive": "Glowing 3D Armor.zip",
+      "sha256": "94fe12b929f4ec0d758a29ed9ea0871ce5727408b387dd89db8aa68089596d5c",
+      "source": "https://modrinth.com/user/tixul/resourcepacks",
+      "examples": [
+        {
+          "title": "Diamond humanoid",
+          "path": "assets/minecraft/textures/entity/equipment/humanoid/diamond.png",
+          "lesson": "ordinary alpha"
+        },
+        {
+          "title": "Diamond encoded variant",
+          "path": "assets/minecraft/textures/entity/equipment/humanoid/e_diamond.png",
+          "lesson": "shader-sensitive alpha 252"
+        }
+      ]
+    },
+    {
+      "id": "just3d",
+      "archive": "Just 3d armors 1.4.zip",
+      "sha256": "bb165eb8764e625e78e2b1f41f3d734074275c7f7e92101cff80bd23a98d19e1",
+      "source": "https://modrinth.com/resourcepack/just-3d-armors",
+      "examples": [
+        {
+          "title": "Diamond humanoid",
+          "path": "assets/minecraft/textures/entity/equipment/humanoid/diamond.png",
+          "lesson": "worn texture layout"
+        },
+        {
+          "title": "Diamond leggings",
+          "path": "assets/minecraft/textures/entity/equipment/humanoid_leggings/diamond.png",
+          "lesson": "worn texture layout"
+        }
+      ]
+    }
+  ]
+}
