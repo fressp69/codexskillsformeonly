@@ -1,0 +1,7 @@
+# Textured ItemDisplay visual assets
+
+A resource-pack model on an ItemDisplay can carry painted ring segments, runes, decorative wavefronts or modular mechanical shells. It is a visual-only alternative to many individual displays when the intended shape is thin or baked into a texture. Keep actual BlockDisplay geometry when a physical-looking volume or independently articulated solid is essential; do not replace persistent walkable world blocks. No model plane creates collision. Use only supported resource-pack features and the actual target API.
+
+Separate local model pivot, item display transformation and entity orientation. Choose the intended display context and confirm that model's transforms; don't double-apply rotations. Reuse existing owner/session lifecycle and common clock, update on meaningful state changes, avoid spawning every frame, remove on expiry/unload/disable. For static repeated visual states use existing item model IDs; for continuously moving assemblies compose transforms from rest pose. Keep server gameplay and visual representation independent.
+
+Budget geometry as well as entity count: a single ItemDisplay with hundreds of elements is not automatically cheap, particularly with many simultaneous viewers/effects. Prefer a minimal silhouette and targeted layered art. Test visuals only via offline source-derived previews here; user checks client performance and appearance. [Source study](../../skills/minecraft-resource-pack-study/references/four-pack-findings.md).

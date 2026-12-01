@@ -21,6 +21,8 @@ server brand asset.
 
 ### References
 
+- For material palettes, low-resolution highlights and atlas budget use [Texture Architect material art](../../skills/blockbench-texture-architect/references/material-art-and-atlas-budget.md).
+
 - Read [prompt patterns](references/prompt-patterns.md) for an underspecified request or a generation/edit prompt template.
 - Read [asset recipes](references/asset-recipes.md) for a pack icon, release banner, server header, or texture concept sheet.
 - For pixel-art item assets, follow [pixel resolution and nearest-neighbor scaling](references/pixel-resolution-and-scaling.md) to produce a native-size texture and crisp enlarged preview without blur.

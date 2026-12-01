@@ -7,6 +7,7 @@ For **every Minecraft-related request only**, follow [AGENTS.md](AGENTS.md): con
 
 | Task | Start here |
 |---|---|
+| Analyse uploaded resource packs, identify actual models, learn reusable design techniques | [minecraft-resource-pack-study](skills/minecraft-resource-pack-study/SKILL.md) |
 | Custom GUI, inventory menus, Fabricator, skill tree, class selection, HUD, GUI previews | [minecraft-custom-gui](skills/minecraft-custom-gui/SKILL.md) |
 | Resource-pack models, textures, fonts, sounds | [minecraft-resource-pack](minecraft-agent-skills/minecraft-resource-pack/SKILL.md) |
 | Pixel art and concept raster assets | [minecraft-imagegen](minecraft-agent-skills/minecraft-imagegen/SKILL.md) |

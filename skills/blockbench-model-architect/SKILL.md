@@ -9,6 +9,8 @@ Use for Minecraft 3D items, tools, mechanical props, decoration, and Blockbench 
 
 ## Workflow
 
+Read [hybrid geometry and source-model interpretation](references/hybrid-geometry.md) for angular/planar models and modular assets. For exported pack JSON use [resource-pack study](../minecraft-resource-pack-study/SKILL.md) and its offline adapter.
+
 1. Read [geometry and format decisions](references/geometry-and-formats.md). Establish silhouette, axes, proportions, intended orientation, real runtime target, joint/pivot positions and a practical element budget. Prefer texture detail for features that do not change silhouette or motion.
 2. Create editable, named cuboids and stable UUIDs with real face UVs and texture references. Preserve existing groups, IDs, geometry, display slots and user edits unless requested. For new Java items start from the project's own working .bbmodel schema if available; otherwise use the example generator as an illustrative starting point, not a guarantee of client compatibility.
 3. Apply [texture architect](../blockbench-texture-architect/SKILL.md) for texel density and atlas planning; [animation studio](../blockbench-animation-studio/SKILL.md) for frame motion; [resource pack](../../minecraft-agent-skills/minecraft-resource-pack/SKILL.md) for actual game export. For finished weapon art obey [weapon art](../minecraft-weapon-art-and-combat/SKILL.md) delivery conventions.

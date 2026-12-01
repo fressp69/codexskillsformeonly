@@ -13,6 +13,8 @@ Default for SkillsSMP: Paper 1.21.11, Java 21, unmodified Java Edition clients w
 
 ## Route by need
 
+- Advanced bars, offset fonts, nine-slice tooltips: [advanced bars and tooltips](references/advanced-bars-and-tooltips.md).
+
 - Visual design, slot mapping and preview: this skill, [methodology](methodology.md), [layout and art](references/layout-and-art.md).
 - Font overlays and positioning: [bitmap fonts and spacing](references/bitmap-fonts-and-spacing.md) and [resource-pack skill](../../minecraft-agent-skills/minecraft-resource-pack/SKILL.md).
 - Native pixel art, concept work and approved texture conversion: [imagegen skill](../../minecraft-agent-skills/minecraft-imagegen/SKILL.md); use its square 512 preview rule for item sprites, not rectangular panels. If image generation is unavailable, deterministic compositing of available assets is still possible; do not pretend generated art exists.

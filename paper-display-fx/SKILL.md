@@ -5,6 +5,8 @@ description: Design and implement animated Minecraft Paper BlockDisplay models, 
 
 # Paper display animation and effects
 
+For resource-pack-backed thin effects and modular static item models read [textured ItemDisplays](references/textured-item-displays.md). Preserve required solid geometry and lifecycle rules.
+
 Start from the action a player should recognize at a distance. Keep its silhouette readable with particles off. Inspect the project's gameplay clock, display helpers, target API and viewer preferences before choosing parts or effects. Load the linked reference for the decision at hand.
 
 | Phase | Working decision |

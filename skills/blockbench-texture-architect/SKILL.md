@@ -5,6 +5,8 @@ description: "Design UV-aware Blockbench textures and atlases, preserve texel de
 
 # Blockbench Texture Architect
 
+For palette, selective highlights, emissive-mask art and sizing shared/multiple atlases, read [material art and atlas budget](references/material-art-and-atlas-budget.md).
+
 Use with [model architect](../blockbench-model-architect/SKILL.md) for geometry and [imagegen](../../minecraft-agent-skills/minecraft-imagegen/SKILL.md) for generation. Inspect actual .bbmodel, texture frames, logical UV sizes and face assignments before changing art. Preserve approved art, alpha, geometry and UVs unless requested.
 
 1. Extract actual face layout with scripts/extract-uv-layout.py; use [UV scale and atlas design](references/uv-and-atlas.md). Choose texel density based on geometry and target, not just texture dimensions.

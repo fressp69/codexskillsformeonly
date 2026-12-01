@@ -5,6 +5,8 @@ description: "Plan Minecraft animated textures, preserve immutable base art, ass
 
 # Blockbench Animation Studio
 
+Read [state models and effects](references/state-models-and-effects.md) when selecting between animated textures and pre-generated pose models.
+
 Use for animated item/block textures, moving energy overlays, atlas flipbooks and animation planning. Read [texture architect](../blockbench-texture-architect/SKILL.md) and [model architect](../blockbench-model-architect/SKILL.md) where relevant. Existing weapon art and paper-display-fx skills take precedence for specialized runtime motion.
 
 1. Establish native frame dimensions, count, tick timing, loop/one-shot behaviour and exact immutable regions. Keep motion separate from base geometry/art. Read [animation and flipbook workflow](references/animation-and-flipbooks.md).
