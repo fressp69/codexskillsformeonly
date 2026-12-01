@@ -12,6 +12,7 @@ server brand asset.
 ## Scope
 
 ### Routing Boundaries
+- `Use together with`: [blockbench-model-architect](../../skills/blockbench-model-architect/SKILL.md) for editable 3D cuboids and offline model previews; [blockbench-texture-architect](../../skills/blockbench-texture-architect/SKILL.md) for actual UV/atlas workflows; [blockbench-animation-studio](../../skills/blockbench-animation-studio/SKILL.md) for flipbook conversion and APNG previews.
 - `Use together with`: [minecraft-custom-gui](../../skills/minecraft-custom-gui/SKILL.md) for functional Minecraft GUI artwork, inventory slot layout and deterministic PNG previews. Rectangular GUI panels do not require square item-sprite previews.
 - `Use when`: the task is generating or editing a bitmap image for a Minecraft project, such as `pack.png`, release art, store thumbnails, concept textures, UI mockups, or server/banner art.
 - `Do not use when`: the task is deterministic resource-pack implementation work such as `pack.mcmeta`, block/item model JSON, blockstates, fonts, sounds, or shader files (`minecraft-resource-pack`).

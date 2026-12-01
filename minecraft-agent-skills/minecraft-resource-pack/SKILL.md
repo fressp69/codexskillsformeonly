@@ -12,6 +12,7 @@ audio assets: textures, models, sounds, language files, and fonts. No Java or mo
 loader is required for those vanilla assets.
 
 ### Routing Boundaries
+- `Use together with`: [blockbench-model-architect](../../skills/blockbench-model-architect/SKILL.md) for editable 3D cuboids and offline model previews; [blockbench-texture-architect](../../skills/blockbench-texture-architect/SKILL.md) for actual UV/atlas workflows; [blockbench-animation-studio](../../skills/blockbench-animation-studio/SKILL.md) for flipbook conversion and APNG previews.
 - `Use together with`: [minecraft-custom-gui](../../skills/minecraft-custom-gui/SKILL.md) for custom inventory GUIs, menu font overlays, spacing glyphs, HUDs and offline layout previews. GUI validation is performed by the user.
 - `Use when`: the deliverable is visual/audio assets (textures, models, sounds, fonts) in resource-pack format.
 - `Do not use when`: the task requires gameplay logic or runtime behavior changes (use `minecraft-datapack`, `minecraft-plugin-dev`, or `minecraft-modding`).

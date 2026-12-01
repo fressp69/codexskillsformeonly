@@ -6,6 +6,7 @@ description: Create and revise Minecraft custom weapon Blockbench assets and imp
 # Minecraft weapon art and combat
 
 ## Workflow and delivery
+- For 3D geometry and offline previews, use [blockbench-model-architect](../blockbench-model-architect/SKILL.md); for UVs and atlases, [blockbench-texture-architect](../blockbench-texture-architect/SKILL.md); for texture frames and APNG, [blockbench-animation-studio](../blockbench-animation-studio/SKILL.md). Preserve this skill's self-contained weapon .bbmodel delivery and runtime decisions.
 - Inspect the latest actual source, approved resource pack, model IDs, user-edited Blockbench assets and gameplay decisions first. Latest user approval wins. Do not recreate approved textures or silently replace working mechanics.
 - For finished weapon art deliver editable self-contained **.bbmodel only**; do not deliver PNG sheets, GIF previews or ZIPs as substitutes unless explicitly requested. Embedded textures must open without absolute local paths. Resource-pack export for integration is a distinct engineering task, not a finished art deliverable.
 - Read actual model format, UVs, texture dimensions, frame metadata, display transforms and element rotations; preserve user touch-ups. A project's logical UV resolution is not necessarily its texture pixel resolution. Never blindly rescale UVs when the embedded texture has a different pixel size.
