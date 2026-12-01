@@ -12,6 +12,7 @@ audio assets: textures, models, sounds, language files, and fonts. No Java or mo
 loader is required for those vanilla assets.
 
 ### Routing Boundaries
+- `Use together with`: [minecraft-custom-gui](../../skills/minecraft-custom-gui/SKILL.md) for custom inventory GUIs, menu font overlays, spacing glyphs, HUDs and offline layout previews. GUI validation is performed by the user.
 - `Use when`: the deliverable is visual/audio assets (textures, models, sounds, fonts) in resource-pack format.
 - `Do not use when`: the task requires gameplay logic or runtime behavior changes (use `minecraft-datapack`, `minecraft-plugin-dev`, or `minecraft-modding`).
 - `Do not use when`: the task is server infrastructure/runtime administration (`minecraft-server-admin`).

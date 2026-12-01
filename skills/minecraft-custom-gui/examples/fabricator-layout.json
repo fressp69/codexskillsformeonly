@@ -1,0 +1,57 @@
+{
+  "rows": 6,
+  "canvas": [
+    176,
+    222
+  ],
+  "schematic": true,
+  "player_inventory": true,
+  "labels": [
+    {
+      "text": "FABRICATOR",
+      "x": 8,
+      "y": 5,
+      "color": "#404040"
+    },
+    {
+      "text": "Recipes / materials / result",
+      "x": 8,
+      "y": 127,
+      "color": "#404040"
+    }
+  ],
+  "slots": [
+    {
+      "slot": 10,
+      "label": "Recipe A"
+    },
+    {
+      "slot": 12,
+      "label": "Recipe B"
+    },
+    {
+      "slot": 14,
+      "label": "Recipe C"
+    },
+    {
+      "slot": 20,
+      "label": "Materials"
+    },
+    {
+      "slot": 24,
+      "label": "Result"
+    },
+    {
+      "slot": 31,
+      "label": "Craft"
+    },
+    {
+      "slot": 45,
+      "label": "Back"
+    },
+    {
+      "slot": 53,
+      "label": "Close"
+    }
+  ]
+}

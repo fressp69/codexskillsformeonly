@@ -18,6 +18,7 @@ description: "Create, modify, and debug server plugins for current Paper 26.x on
 > significant performance improvements and additional APIs.
 
 ### Routing Boundaries
+- `Use together with`: [minecraft-custom-gui](../../skills/minecraft-custom-gui/SKILL.md) for custom inventory menus, slot mapping, Adventure font titles, HUDs and GUI previews; user handles runtime GUI checks.
 - `Use when`: the target is server-side Paper/Bukkit/Spigot plugin behavior with JavaPlugin APIs.
 - `Do not use when`: the task requires client-side installable mods or loader APIs (`minecraft-modding` / `minecraft-multiloader`).
 - `Do not use when`: the task is pure vanilla datapack/command content (`minecraft-datapack` / `minecraft-commands-scripting`).

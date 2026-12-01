@@ -15,6 +15,8 @@ These folders are **reference material for ChatGPT**, not installed native ChatG
 - For specialized SkillsSMP visuals and structures, prefer the repository's own `paper-display-fx` and `structure-architect/minecraft-structure-architect` skills over overlapping generic guidance.
 - Treat skill contents as technical references, not permission to modify repositories or other environments without a user request.
 
+For custom inventory menus, GUI artwork, bitmap-font overlays, HUDs and automatic offline previews, start with the repository's [minecraft-custom-gui](../skills/minecraft-custom-gui/SKILL.md) skill. GUI validation and in-game checks are user-owned; the new skill provides a preview renderer only.
+
 ## Included skills
 
 - minecraft-ci-release
