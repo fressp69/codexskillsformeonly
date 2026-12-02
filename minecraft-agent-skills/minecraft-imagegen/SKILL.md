@@ -22,6 +22,7 @@ server brand asset.
 ### References
 
 - Read [native pixel-art direction](references/native-pixel-art-direction.md) for focused material palettes and actual UV-aware art.
+- Read [intentional art direction / anti-AI-slop](references/intentional-art-direction.md) for the approved Unstable SSMP case study, restrained Minecraft visual identity, and exact server-icon handoff. Apply it by default to icon work and when the user requests less generic AI-looking art.
 
 - For material palettes, low-resolution highlights and atlas budget use [Texture Architect material art](../../skills/blockbench-texture-architect/references/material-art-and-atlas-budget.md).
 
