@@ -7,6 +7,7 @@ description: "Design Minecraft-style armor, wearable texture layers, layered cub
 
 Use for helmets, chestplates, leggings, boots, full suits, and equipment artwork. Read the root AGENTS.md, existing user edits and target version. Default SkillsSMP is Paper 1.21.11 with unmodified Java clients. Decide whether deliverable is inventory artwork, held item, editable full-body concept, vanilla equipment texture layers, or client-dependent custom worn geometry BEFORE modeling.
 
+- [FiskHeroes suit design lessons](references/fiskheroes-design-lessons.md): layered armor, sparse light masks, state-driven nanite coverage, folding modules, propulsion effects and legacy-to-modern rendering boundaries.
 - [Player proportions](references/player-proportions.md): standard player and limb pivots, coordinate conventions.
 - [Layered geometry](references/layered-armor-geometry.md): thin plates, inflation, silhouette and movement.
 - [Equipment textures](references/armor-layer-texturing.md): conventional humanoid/leggings UV layout and alpha.
