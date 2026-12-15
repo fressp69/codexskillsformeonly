@@ -1,0 +1,4 @@
+# Minecraft structure generation skill
+Load SKILL.md as an agent skill (where supported), or attach this ZIP to a project and instruct the assistant to follow it. Python scripts need only Python 3. This repository contains the skill; account-level installation is separate.
+
+Coverage: 17 Kingdoms custom base templates; 15 Kingdoms sitepacks and 27 Story sitepacks (42 archive entries, overlapping names), all metadata, 1 group each (2,161 decoded chunks, 16,529 sections), zero sampled decode errors. 1,531 group files exist across the two archives. Full group audit exceeded execution limits; sampled material counts are explicitly labelled. Expanded source snapshot has no packaged site.nbt or .schem resources. No comprehensive visual review, live server load, arena map decoder or block entity authoring implementation. The example cabin is a format demonstration, not a polished replacement base.
