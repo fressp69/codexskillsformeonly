@@ -2,6 +2,8 @@
 
 Accessed 2026-12-18; target Java 1.21.11. Read this with the per-topic guides. Sources establish different things: a mechanics page is not an inspected schematic, and an author report is not our live test.
 
+**Follow-up:** normal browser downloads subsequently retrieved Breeze bottle v2/file 9572 and Wolf Cannon 1.1/file 10774. They have now been decoded, with exact placements, source inventories and entity setup recorded in [the current build evidence](exact-build-evidence.md). The 403/missing-artifact statements below record the earlier HTTP-only stage and are superseded for those two files.
+
 ## Primary implementation evidence
 
 [Offline target-code study](vanilla-code-study.md) records checksums, official mappings, exact data paths and mapped methods for the supplied 1.21.11 server. It covers stone loot, the wind-charge recipe/breeze loot, web/piston movement, projectile variants, fishing-hook range, wolf release/follow/teleport and pearl tickets. No game binaries or source are bundled.

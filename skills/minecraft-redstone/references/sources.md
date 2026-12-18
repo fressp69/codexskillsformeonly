@@ -4,6 +4,8 @@ Accessed 2026-12-18. Original engineering synthesis and small fixtures accompany
 
 For the farm, breeze-capture and wolf-deployment expansion, read [the additional source ledger](farm-wind-sources.md) and [offline vanilla-code study](vanilla-code-study.md). The latter records target-JAR hashes and mapped methods, not a runtime test.
 
+For the later actual schematic downloads, complete static placements and compact-design proposals, [the exact-build evidence record](exact-build-evidence.md) supersedes historical file-access failures.
+
 ## Version authority
 
 | Source | What it establishes / limit |

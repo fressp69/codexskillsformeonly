@@ -2,6 +2,8 @@
 
 Java 1.21.11 research, 2026-12-18. Distinguish source-supported behavior, creator tests and untested adaptations. [Offline target-code record](vanilla-code-study.md) supports the core capture mechanism and data-file distinctions.
 
+**Artifact follow-up:** the creator's Breeze bottle v2 has now been downloaded and decoded. Use [the exact 21-record plan and mob commissioning guide](exact-breeze-bottle.md) and [updated evidence](exact-build-evidence.md). Historical retrieval failures below describe the initial research, not the current availability of file 9572.
+
 ## Three different resources
 
 | Resource | How obtained | What storage means |

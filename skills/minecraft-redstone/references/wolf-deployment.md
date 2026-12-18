@@ -1,5 +1,7 @@
 # Orbital wolf systems and remote controls
 
+**Artifact follow-up:** revision 1.1/file 10774 has now been downloaded and decoded. Use [the exact build, chunk anchoring and setup guide](exact-wolf-cannon.md). The earlier failed retrieval below is retained as research history; [current evidence](exact-build-evidence.md) supersedes its artifact-availability limitation.
+
 ## Establish which mechanism the user means
 
 The name can refer to a **vanilla pet-teleport deployment mechanism**, an actual entity launcher, a command/datapack imitation or a server mod. Do not assume wolf deployment needs TNT or wind-charge acceleration. A dramatic SMP clip does not establish vanilla behavior, unlimited range or server-side permissions.
