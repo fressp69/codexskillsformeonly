@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft Java Redstone"
+  short_description: "Build and troubleshoot Java 1.21.11 redstone machines"
+  default_prompt: "Use $minecraft-redstone to design or troubleshoot this Java 1.21.11 mechanism."
