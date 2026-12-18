@@ -2,6 +2,8 @@
 
 Accessed 2026-12-18. Original engineering synthesis and small fixtures accompany concise source summaries; external manuals, videos, schematics and code are not redistributed. Links are research references, not an assertion of compatibility for every build on the page.
 
+For the farm, breeze-capture and wolf-deployment expansion, read [the additional source ledger](farm-wind-sources.md) and [offline vanilla-code study](vanilla-code-study.md). The latter records target-JAR hashes and mapped methods, not a runtime test.
+
 ## Version authority
 
 | Source | What it establishes / limit |

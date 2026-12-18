@@ -29,4 +29,4 @@ Record server version/build, vanilla/Fabric/NeoForge/Paper, gameplay-changing mo
 - **Proposed:** original plan/adaptation requiring in-game tests.
 - **User-verified:** record environment, artifact hash, results and coverage before assigning this label.
 
-No Minecraft runtime was launched while authoring this library. Controller source was inspected; creator videos were located through indexed descriptions/metadata, not watched frame by frame. No creator world or schematic is bundled. Advanced design studies are not certified 1.21.11 builds.
+No Minecraft runtime was launched while authoring this library. Controller source and [selected official 1.21.11 classes/data](vanilla-code-study.md) were inspected offline; creator videos were located through indexed descriptions/metadata, not watched frame by frame. No creator world or schematic is bundled. Advanced design studies are not certified 1.21.11 builds. See the additional [farm/wind evidence ledger](farm-wind-sources.md).

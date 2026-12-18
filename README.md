@@ -7,7 +7,7 @@ For **every Minecraft-related request only**, follow [AGENTS.md](AGENTS.md): con
 
 | Task | Start here |
 |---|---|
-| Java 1.21.11 redstone, doors, flying machines, chunk loading, storage, TNT cannons and railguns | [minecraft-redstone](skills/minecraft-redstone/SKILL.md) |
+| Java 1.21.11 redstone, material farms, wind-charge capture, wolf deployment, doors, flying machines, chunk loading and cannons | [minecraft-redstone](skills/minecraft-redstone/SKILL.md) |
 | Analyse uploaded resource packs, identify actual models, learn reusable design techniques | [minecraft-resource-pack-study](skills/minecraft-resource-pack-study/SKILL.md) |
 | Wearable armor, helmets, layered geometry, equipment textures and static armor previews | [minecraft-armor-architect](skills/minecraft-armor-architect/SKILL.md) |
 | Custom GUI, inventory menus, Fabricator, skill tree, class selection, HUD, GUI previews | [minecraft-custom-gui](skills/minecraft-custom-gui/SKILL.md) |

@@ -1,6 +1,6 @@
 ---
 name: minecraft-redstone
-description: Design, explain, build, and troubleshoot Minecraft Java redstone mechanisms, targeting 1.21.11. Use for component behavior, timing, piston doors, slime/honey flying machines, logic, storage, autocrafting, chunk loading, TNT cannons, arrow railguns, and orbital strike systems.
+description: Design, explain, build, and troubleshoot Minecraft Java 1.21.11 redstone mechanisms and material farms. Covers components, timing, doors, flying machines, storage, iron/stone/wood farms, chunk loading, wind-charge capture, breeze cages, TNT/arrow cannons, and wolf teleport mechanisms.
 ---
 
 # Minecraft Java redstone
@@ -22,6 +22,9 @@ Read [version boundaries](references/java-1.21.11.md) for version-sensitive work
 | Doors, extenders, elevators, moving block sequences | [Piston mechanisms](references/piston-mechanisms.md) |
 | Flying machines, sweepers, docks, tunnel bores | [Slimestone](references/flying-machines.md) |
 | Sorters, item transport, crafters, brewing/farm integration | [Item systems](references/item-systems.md) |
+| Common easy farms; choose by cost and actual player involvement | [Farm selection](references/farm-selection.md), then the linked iron, stone, wood or common-farm guide |
+| Breeze cages, captured wind charges, projectile stasis and launchers | [Wind-charge engineering](references/wind-charge-engineering.md) |
+| Orbital wolf cannons, fishing-rod remotes, pet teleportation | [Wolf deployment](references/wolf-deployment.md) |
 | TNT cannons, arrow railguns, orbital systems | [Cannon engineering](references/cannons.md), then [studied designs](references/design-studies.md) |
 | Exact simple teaching builds | [Worked fixtures](references/worked-fixtures.md) |
 | A broken mechanism or acceptance plan | [Troubleshooting](references/troubleshooting.md) |
@@ -47,6 +50,7 @@ Use the user's existing authorization. Do not launch Minecraft, operate the clie
 - For 1.21.11, do not prescribe fixed spawn chunks, old camelCase gamerules, or a blanket ban on remotely loaded crop growth. See version notes.
 - QC and short-pulse sticky-piston behavior are Java mechanics; they do not make arbitrary simultaneous actions deterministic. Preserve creator orientation until tested otherwise.
 - Cannon calibration belongs to a particular revision and payload. No universal TNT count/range formula, guaranteed totem bypass, or compatibility claim from a mirror's version tags.
+- Separate generated blocks from collected items, projectile entities from wind-charge items, and a loaded farm from a player-operated one. TNT harvesting does not grant Silk Touch, place saplings, or substitute for every mob farm's nearby-player requirement.
 
 ## Deliver and maintain evidence
 
